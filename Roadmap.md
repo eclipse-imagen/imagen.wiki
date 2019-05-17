@@ -2,6 +2,8 @@ This page covers the scope and activities for upcoming ImageN releases. This is 
 
 This page is focused on planned activities, feature requests and new ideas are restricted to the issue tracker. Our experience shows that listing ideas on a roadmap discourages participation and leads to disappointment.
 
+If an item is marked *tentative* it is an invitation to collaborate on the feature, do not plan around the feature being available.
+
 # Eclipse ImageN 0.4.0
 
 *Restructure project as ImageN, confirming everything compiles so we do not miss anything.*
@@ -69,11 +71,38 @@ Documentation progress (`x` done, `-` in progress, ` ` no progress):
 
 *A dropin replacement for Java Advanced Imaging API allowing projects to migrate and test by replacing package names.*
 
-* [ ] Test case for each module, using demos as inspiration
-* [ ] QA check exposure to split package restriction
-* [ ] If required use ServiceLocator to register operations across jars
-* [ ] restructure modules for effective distribution
-* [ ] isolate codecs into Java 8 specific profile
+* [ ] Remove Java Extension support (do not look up translations in jre/lib/folder)
+* [ ] Tentative: Test case for each module, using demos as inspiration
+* [ ] Restructure modules for effective distribution
+  * [ ] QA check exposure to split package restriction
+  * [ ] Tentative: If required use ServiceLocator to register operations across jars
+* [ ] Tentative: Isolate codecs into Java 8 specific profile
+  * [ ] Support Java 11 build
+
+# Eclipse ImageN 0.8.0
+
+*Confirm migration instructions work*
+
+* [ ] Tentative: Acceptance testing from Oracle
+* [ ] Testing on a branch of JAI-EXT, GeoTools, GeoWebCache, GeoServer
+
+# Eclipse ImageN 0.8.0
+
+*Address outdated functionality*
+
+* [ ] JAI-EXT improvements
+
+  * [ ] Concurrent registry, using read write locks for improved performance over synchronized
+  * [ ] Concurrent Tile Cache, isolate as separate module due to use of google cache concurrent.
+
+* [ ] Tentative: Tile Cache using read write locks rather than synchronization
+
+# Eclipse ImageN 0.9.0
+
+*Set up clear deprecations for projects migrating to ImageN*.
+
+* [ ] deprecate provided codecs, the ImageIO codecs included in JRE are recommended
+* [ ] deprecate client-server RMI functionality, it is outdated.
 
 # Eclipse ImageN 1.0.0
 
