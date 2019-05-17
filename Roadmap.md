@@ -34,7 +34,7 @@ If an item is marked *tentative* it is an invitation to collaborate on the featu
 
 * [ ] Oracle contribution of tutorial, demos and documentation.
    
-  * [x] License and package changed.
+  * [ ] License and package changed.
   * [x] integrated into maven build
   * [x] Initial documentation conversation to markdown using pandoc
   * [ ] Documentation migration (see table below)
@@ -69,7 +69,7 @@ Documentation progress (`x` done, `-` in progress, ` ` no progress):
 
 # Eclipse ImageN 0.5.0
 
-*Release packaging confirming library functions*
+*Release packaging confirming library functions.*
 
 * [ ] Remove Java Extension support (do not look up translations in jre/lib/folder)
 * [ ] Tentative: Test case for each module, using demos as inspiration
@@ -88,7 +88,7 @@ Documentation progress (`x` done, `-` in progress, ` ` no progress):
 
 # Eclipse ImageN 0.8.0
 
-*Address outdated functionality*
+*Address outdated functionality.*
 
 * [ ] JAI-EXT improvements
 
@@ -99,14 +99,17 @@ Documentation progress (`x` done, `-` in progress, ` ` no progress):
 
 # Eclipse ImageN 0.9.0
 
-*Set up clear deprecations for projects migrating to ImageN*.
+*Set up clear deprecations for projects migrating to ImageN.*
 
 * [ ] deprecate provided codecs, the ImageIO codecs included in JRE are recommended
 * [ ] deprecate client-server RMI functionality, it is outdated.
 
 # Eclipse ImageN 1.0.0
 
-The initial release of ImageN is covered by the Eclipse Incubation process:
+* Initial Eclipse ImageN release.*
 
-* [ ] Release Review, which double checks "contributions" and license
-* [ ] IP changelog 
+* [ ] Project Logo
+* [ ] Eclipse Incubation
+
+  * [ ] Release Review, which double checks "contributions" and license
+  * [ ] IP changelog 
