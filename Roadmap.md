@@ -106,10 +106,10 @@ Documentation progress (`x` done, `-` in progress, ` ` no progress):
 
 # Eclipse ImageN 1.0.0
 
-* Initial Eclipse ImageN release.*
+*Initial Eclipse ImageN release.*
 
-* [ ] Project Logo
+* [ ] Tentative: Project Logo
 * [ ] Eclipse Incubation
 
-  * [ ] Release Review, which double checks "contributions" and license
-  * [ ] IP changelog 
+  * [ ] Release Review (review and feedback from Eclipse community)
+  * [ ] IP changelog (which double checks "contributions" and license)
