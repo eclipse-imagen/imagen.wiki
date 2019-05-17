@@ -8,34 +8,43 @@ This page is focused on planned activities, feature requests and new ideas are r
 
 * [x] Restructure LocationTech Raster Processing Engine to Eclipse ImageN
       
-      * [x] restructure review
-      * [x] name approved
-      * [x] license approved
-      * [x] project page updated
-      * [x] project documentation
-      * [ ] mailing list
-      * [x] CQ19766 submitted
-      * [ ] CQ19766 code approved
+  * [x] restructure review
+  * [x] name approved
+  * [x] license approved
+  * [x] project page updated
+  * [x] project documentation
+  * [ ] mailing list
+  * [x] CQ19766 submitted
+  * [ ] CQ19766 code approved
 
 * [x] Change to Apache License v 2.0
-* [ ] Oracle contribution of Java Advanced Imaging (JAI) API. License and package changed.
-      
-      * [x] CQ1981 submitted
-      * [ ] CQ1981 demos and tutorials approved
-      * [x] CQ1981 provide replacement images
-      * [ ] CQ1981 documentation approved
-
-* [ ] Oracle contribution of tutorial, demos and documentation. License and package changed. Documentation converted to Markdown.
 * [x] Jekyell documentation build using *Just the Docs* theme.
-* [x] JAI to ImageN migration instructions
+
+  * [x] JAI to ImageN migration instructions
+  * [ ] Deploy on GitHub pages
+
+* [ ] Oracle contribution of Java Advanced Imaging (JAI) API. License and package changed.
+  
+  * [x] integrate with maven build
+  * [x] CQ1981 submitted
+  * [ ] CQ1981 demos and tutorials approved
+  * [x] CQ1981 provide replacement images
+  * [ ] CQ1981 documentation approved
+
+* [ ] Oracle contribution of tutorial, demos and documentation.
+   
+  * [x] License and package changed.
+  * [x] integrated into maven build
+  * [x] Initial documentation conversation to markdown using pandoc
+  * [ ] Documentation migration (see table below)
 
 Documentation progress (`x` done, `-` in progress, ` ` no progress):
 
-| chapter                 | markdown | links   | anchors | figures | tables | listings | API |
+| chapter                 | markdown | links   | ImageN  | figures | tables | listings | API |
 | ----------------------- | -------- | ------- | ------- | ------- | ------ | -------  | --- |
 | preface                 | x        | x       | x       |         |        |          | x   |
-| introduction            | x        |         |         |         |        |          |     |
-| j2d-concepts            | x        |         |         |         |        |          |     |
+| introduction            | x        | x       | x       |         |        | x        |     |
+| j2d-concepts            | x        |         | x       |         |        |          |     |
 | programming environment | x        |         |         |         |        |          |     |
 | acquisition             | x        |         |         |         |        |          |     |
 | color                   | x        |         |         |         |        |          |     |
