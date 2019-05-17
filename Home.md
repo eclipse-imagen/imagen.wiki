@@ -1,9 +1,7 @@
 [Eclipse ImageN|http://projects.eclipse.org/projects/technology.imagen] development:
 
-* http://github.com/eclipse/imagen
+* [Eclipse ImageN Project](http://github.com/eclipse/imagen)
 * [GitHub Issues](https://github.com/eclipse/imagen/issues)
-* [Bugzilla Issues]()
-
 
 # Project History
 
