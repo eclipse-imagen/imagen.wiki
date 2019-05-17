@@ -109,3 +109,4 @@ Documentation progress (`x` done, `-` in progress, ` ` no progress):
 The initial release of ImageN is covered by the Eclipse Incubation process:
 
 * [ ] Release Review, which double checks "contributions" and license
+* [ ] IP changelog 
