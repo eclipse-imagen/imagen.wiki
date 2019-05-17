@@ -26,10 +26,9 @@ This page is focused on planned activities, feature requests and new ideas are r
 * [ ] Oracle contribution of Java Advanced Imaging (JAI) API. License and package changed.
   
   * [x] integrate with maven build
-  * [x] CQ1981 submitted
-  * [ ] CQ1981 demos and tutorials approved
-  * [x] CQ1981 provide replacement images
-  * [ ] CQ1981 documentation approved
+  * [x] CQ19681 submitted
+  * [x] CQ19681 License approved
+  * [ ] CQ19681 code approved
 
 * [ ] Oracle contribution of tutorial, demos and documentation.
    
@@ -37,6 +36,11 @@ This page is focused on planned activities, feature requests and new ideas are r
   * [x] integrated into maven build
   * [x] Initial documentation conversation to markdown using pandoc
   * [ ] Documentation migration (see table below)
+  * [x] CQ19766 submitted
+  * [x] CQ19766 demos approved
+  * [ ] CQ19766 tutorial approved
+  * [x] CQ19766 tutorial provide replacement images
+  * [ ] CQ19766 documentation approved
 
 Documentation progress (`x` done, `-` in progress, ` ` no progress):
 
