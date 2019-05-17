@@ -1,6 +1,6 @@
-This page covers the scope and activities for upcoming ImageN releases. This is a community lead project and we very much welcome your participation.
+This page covers the scope and activities for upcoming ImageN releases. This is a community led project and we very much welcome your participation.
 
-This page is focused on planned activities, feature requests and new ideas are restricted to the issue tracker. Our experience shows that listing ideas on a roadmap discourages participation and leads to disappointment.
+This page is focused on planned activities. Feature requests and new ideas are restricted to the issue tracker. Our experience shows that listing ideas on a roadmap discourages participation and leads to disappointment.
 
 If an item is marked *tentative* it is an invitation to collaborate on the feature, do not plan around the feature being available.
 
@@ -69,7 +69,7 @@ Documentation progress (`x` done, `-` in progress, ` ` no progress):
 
 # Eclipse ImageN 0.5.0
 
-*A dropin replacement for Java Advanced Imaging API allowing projects to migrate and test by replacing package names.*
+*Release packaging confirming library functions*
 
 * [ ] Remove Java Extension support (do not look up translations in jre/lib/folder)
 * [ ] Tentative: Test case for each module, using demos as inspiration
@@ -81,7 +81,7 @@ Documentation progress (`x` done, `-` in progress, ` ` no progress):
 
 # Eclipse ImageN 0.8.0
 
-*Confirm migration instructions work*
+*A dropin replacement for Java Advanced Imaging API allowing projects to migrate and test by replacing package names.*
 
 * [ ] Tentative: Acceptance testing from Oracle
 * [ ] Testing on a branch of JAI-EXT, GeoTools, GeoWebCache, GeoServer
