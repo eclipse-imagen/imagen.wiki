@@ -11,13 +11,13 @@ This page is focused on planned activities, feature requests and new ideas are r
   * [x] restructure review
   * [x] name approved
   * [x] license approved
+  * [x] change to Apache License v 2.0
   * [x] project page updated
   * [x] project documentation
   * [ ] mailing list
   * [x] CQ19766 submitted
   * [ ] CQ19766 code approved
 
-* [x] Change to Apache License v 2.0
 * [x] Jekyell documentation build using *Just the Docs* theme.
 
   * [x] JAI to ImageN migration instructions
