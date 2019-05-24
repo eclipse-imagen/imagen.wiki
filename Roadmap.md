@@ -2,6 +2,13 @@ This page covers the scope and activities for upcoming ImageN releases. This is 
 
 This page is focused on planned activities. Feature requests and new ideas are restricted to the issue tracker. Our experience shows that listing ideas on a roadmap discourages participation and leads to disappointment.
 
+* [Eclipse ImageN 0.4.0](#eclipse-imagen-040) Restructure project as ImageN, confirming everything compiles so we do not miss anything.
+* [Eclipse ImageN 0.5.0](#eclipse-imagen-050) Release packaging confirming library functions.
+* [Eclipse ImageN 0.6.0](#eclipse-imagen-060) A dropin replacement for Java Advanced Imaging API allowing projects to migrate and test by replacing package names.
+* [Eclipse ImageN 0.7.0](#eclipse-imagen-070) Address outdated functionality.
+* [Eclipse ImageN 0.9.0](#eclipse-imagen-080) Set up clear deprecations for projects migrating to ImageN.
+* [Eclipse ImageN 1.0.0](#eclipse-imagen-100) Initial Eclipse ImageN release.
+
 If an item is marked *tentative* it is an invitation to collaborate on the feature, do not plan around the feature being available.
 
 # Eclipse ImageN 0.4.0
@@ -80,14 +87,14 @@ Documentation progress (`x` done, `-` in progress, ` ` no progress):
   * [ ] Support OpenJDK 8 build
   * [ ] Support Java 11 build
 
-# Eclipse ImageN 0.8.0
+# Eclipse ImageN 0.6.0
 
 *A dropin replacement for Java Advanced Imaging API allowing projects to migrate and test by replacing package names.*
 
 * [ ] Tentative: Acceptance testing from Oracle
 * [ ] Testing on a branch of JAI-EXT, GeoTools, GeoWebCache, GeoServer
 
-# Eclipse ImageN 0.8.0
+# Eclipse ImageN 0.7.0
 
 *Address outdated functionality.*
 
@@ -98,7 +105,7 @@ Documentation progress (`x` done, `-` in progress, ` ` no progress):
 
 * [ ] Tentative: Tile Cache using read write locks rather than synchronization
 
-# Eclipse ImageN 0.9.0
+# Eclipse ImageN 0.8.0
 
 *Set up clear deprecations for projects migrating to ImageN.*
 
