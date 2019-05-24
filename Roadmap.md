@@ -23,26 +23,26 @@ If an item is marked *tentative* it is an invitation to collaborate on the featu
 * [x] Jekyell documentation build using *Just the Docs* theme.
 
   * [x] JAI to ImageN migration instructions
-  * [ ] Deploy on GitHub pages
+  * [x] Deploy on GitHub pages
 
-* [ ] Oracle contribution of Java Advanced Imaging (JAI) API. License and package changed.
+* [x] Oracle contribution of Java Advanced Imaging (JAI) API. License and package changed.
   
   * [x] integrate with maven build
   * [x] CQ19681 submitted
   * [x] CQ19681 License approved
-  * [ ] CQ19681 code approved
+  * [x] CQ19681 code approved
 
-* [ ] Oracle contribution of tutorial, demos and documentation.
+* [x] Oracle contribution of tutorial, demos and documentation.
    
-  * [ ] License and package changed.
+  * [x] License and package changed.
   * [x] integrated into maven build
   * [x] Initial documentation conversation to markdown using pandoc
   * [ ] Documentation migration (see table below)
   * [x] CQ19766 submitted
   * [x] CQ19766 demos approved
-  * [ ] CQ19766 tutorial approved
+  * [x] CQ19766 tutorial approved
   * [x] CQ19766 tutorial provide replacement images
-  * [ ] CQ19766 documentation approved
+  * [x] CQ19766 documentation approved
 
 Documentation progress (`x` done, `-` in progress, ` ` no progress):
 
@@ -74,9 +74,10 @@ Documentation progress (`x` done, `-` in progress, ` ` no progress):
 * [ ] Remove Java Extension support (do not look up translations in jre/lib/folder)
 * [ ] Tentative: Test case for each module, using demos as inspiration
 * [ ] Restructure modules for effective distribution
-  * [ ] QA check exposure to split package restriction
+  * [x] QA check exposure to split package restriction (yes codec and core share a package)
   * [ ] Tentative: If required use ServiceLocator to register operations across jars
 * [ ] Tentative: Isolate codecs into Java 8 specific profile
+  * [ ] Support OpenJDK 8 build
   * [ ] Support Java 11 build
 
 # Eclipse ImageN 0.8.0
