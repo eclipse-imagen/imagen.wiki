@@ -55,10 +55,10 @@ Documentation progress (`x` done, `-` in progress, ` ` no progress):
 
 | chapter                 | markdown | links   | ImageN  | figures | tables | listings | API |
 | ----------------------- | -------- | ------- | ------- | ------- | ------ | -------  | --- |
-| preface                 | x        | x       | x       |         |        |          | x   |
-| introduction            | x        | x       | x       |         |        | x        |     |
-| j2d-concepts            | x        |         | x       |         |        |          |     |
-| programming environment | x        |         |         |         |        |          |     |
+| preface                 | x        | x       | x       | -       | -      | -        | x   |
+| introduction            | x        | x       | x       | -       | -      | x        | -   |
+| j2d-concepts            | x        | x       | x       | x       | x      | x        | x   |
+| programming environment | x        | x       | x       | x       | x      | x        | x   |
 | acquisition             | x        |         |         |         |        |          |     |
 | color                   | x        |         |         |         |        |          |     |
 | image-manipulation      | x        |         |         |         |        |          |     |
