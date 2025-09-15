@@ -3,13 +3,11 @@ This page covers the scope and activities for upcoming ImageN releases. This is 
 This page is focused on planned activities. Feature requests and new ideas are restricted to the issue tracker. Our experience shows that listing ideas on a roadmap discourages participation and leads to disappointment.
 
 * [Eclipse ImageN 0.4.0](#eclipse-imagen-040) Restructure project as ImageN, confirming everything compiles so we do not miss anything.
-* [Eclipse ImageN 0.5.0](#eclipse-imagen-050) Release packaging confirming library functions.
-* [Eclipse ImageN 0.6.0](#eclipse-imagen-060) A dropin replacement for Java Advanced Imaging API allowing projects to migrate and test by replacing package names.
-* [Eclipse ImageN 0.7.0](#eclipse-imagen-070) Address outdated functionality.
-* [Eclipse ImageN 0.9.0](#eclipse-imagen-080) Set up clear deprecations for projects migrating to ImageN.
-* [Eclipse ImageN 1.0.0](#eclipse-imagen-100) Initial Eclipse ImageN release.
+  
+  Mix in the [JAI Extension project]() operators and test cases in order to stabilize library for release.
 
-If an item is marked *tentative* it is an invitation to collaborate on the feature, do not plan around the feature being available.
+* [Eclipse ImageN 0.5.0](#eclipse-imagen-050) Migrate JAI constants to ImageN
+* [Eclipse ImageN 1.0.0](#eclipse-imagen-100) Initial Eclipse ImageN release.
 
 # Eclipse ImageN 0.4.0
 
@@ -74,49 +72,45 @@ Documentation progress (`x` done, `-` in progress, ` ` no progress):
 | api-summary             |          |         |         |         |        |          | x   |
 | codec                   |          |         |         |         |        |          | x   |
 
-# Eclipse ImageN 0.5.0
+## Maven Structure
 
-*Release packaging confirming library functions.*
-
-* [ ] Remove Java Extension support (do not look up translations in jre/lib/folder)
-* [ ] Tentative: Test case for each module, using demos as inspiration
 * [ ] Restructure modules for effective distribution
   * [x] QA check exposure to split package restriction (yes codec and core share a package)
   * [ ] Tentative: If required use ServiceLocator to register operations across jars
-* [ ] Tentative: Isolate codecs into Java 8 specific profile
-  * [ ] Support OpenJDK 8 build
-  * [ ] Support Java 11 build
+* [x] Support Java 17 build
+* [x] A replacement for Java Advanced Imaging API allowing projects to migrate and test by replacing package names.
+      and running a migrate script.
 
-# Eclipse ImageN 0.6.0
+  * [x] Testing on a branch of JAI-EXT, GeoTools, GeoWebCache, GeoServer
 
-*A dropin replacement for Java Advanced Imaging API allowing projects to migrate and test by replacing package names.*
+* [x] JAI-EXT improvements
+  * [x] Operators with ROI and NoData support, and test coverage
+  * [x] Concurrent registry, using read write locks for improved performance over synchronized
+  * [x] Concurrent Tile Cache, isolate as separate module due to use of google cache concurrent.
+  * [ ] Tentative: Tile Cache using read write locks rather than synchronization
 
-* [ ] Tentative: Acceptance testing from Oracle
-* [ ] Testing on a branch of JAI-EXT, GeoTools, GeoWebCache, GeoServer
+* [ ] Set up clear deprecations for projects migrating to ImageN
+  * [ ] isolate unsupported code into legacy module
+  * [ ] deprecate provided codecs, the ImageIO codecs included in JRE are recommended
+  * [ ] deprecate client-server RMI functionality, it is outdated.
 
-# Eclipse ImageN 0.7.0
+* [ ] Release 
+  * [x] Tentative: Project Logo
+  * [x] Migrate instrucitons
+  * [x] Update documentation to describe JAI and JAI-Ext contributions
+    [x] Jiffle User Guide
+ 
+# Eclipse ImageN 0.5.0 
 
-*Address outdated functionality.*
+*Migrate JAI references to ImageN.*
 
-* [ ] JAI-EXT improvements
-
-  * [ ] Concurrent registry, using read write locks for improved performance over synchronized
-  * [ ] Concurrent Tile Cache, isolate as separate module due to use of google cache concurrent.
-
-* [ ] Tentative: Tile Cache using read write locks rather than synchronization
-
-# Eclipse ImageN 0.8.0
-
-*Set up clear deprecations for projects migrating to ImageN.*
-
-* [ ] deprecate provided codecs, the ImageIO codecs included in JRE are recommended
-* [ ] deprecate client-server RMI functionality, it is outdated.
+* [ ] Migrate constants
+* [ ] Update documentation
 
 # Eclipse ImageN 1.0.0
 
 *Initial Eclipse ImageN release.*
 
-* [ ] Tentative: Project Logo
 * [ ] Eclipse Incubation
 
   * [ ] Release Review (review and feedback from Eclipse community)
