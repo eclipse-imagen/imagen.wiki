@@ -1,4 +1,15 @@
-This page covers the scope and activities for upcoming ImageN releases. This is a community led project and we very much welcome your participation.
+## Current Development
+
+* The roadmap activity moved to https://github.com/orgs/eclipse-imagen/projects/1/views/1
+* The project has reviewed funding as part of [GeoServer 3 Crowdfunding]() campaign, which has been successful.
+  
+  The result is a "milestone 1 deliverable" of ImageN 1.0 September 2025. The idea is to short cut the development
+  timeframe by combining with the JAI-Ext project in order to have improved operators, better performance,
+  and importantly test coverage for release.
+
+## Roadmap Overview
+
+This is a community led project and we very much welcome your participation.
 
 This page is focused on planned activities. Feature requests and new ideas are restricted to the issue tracker. Our experience shows that listing ideas on a roadmap discourages participation and leads to disappointment.
 
