@@ -29,7 +29,7 @@ This page is focused on planned activities. Feature requests and new ideas are r
 
 # Eclipse ImageN 0.4.0
 
-Restructure project as ImageN, confirming everything compiles so we do not miss anything.
+Restructure project as ImageN, combing JAI and JAI-Ext codebase, and confirming everything compiles so we do not miss anything.
 
 Scheduled 2025 Q3: https://github.com/eclipse-imagen/imagen/releases/tag/0.4.0 
 
