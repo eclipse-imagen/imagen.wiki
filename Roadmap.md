@@ -15,14 +15,25 @@ This page is focused on planned activities. Feature requests and new ideas are r
 
 * [Eclipse ImageN 0.4.0](#eclipse-imagen-040) Restructure project as ImageN, confirming everything compiles so we do not miss anything.
   
-  Mix in the [JAI Extension project]() operators and test cases in order to stabilize library for release.
+  Mix in the [JAI Extension project](https://github.com/geosolutions-it/jai-ext) operators, performance improvements, and test cases in order to stabilize library for release.
 
-* [Eclipse ImageN 0.5.0](#eclipse-imagen-050) Migrate JAI constants to ImageN
+  Scheduled: 2025-Q3
+
+* [Eclipse ImageN 0.9.0](#eclipse-imagen-090) Stablize API, changing JAI references to ImageN
+  
+  Scheduled: 2025-Q4
+
 * [Eclipse ImageN 1.0.0](#eclipse-imagen-100) Initial Eclipse ImageN release.
+
+  Scheduled: 2026-Q1
 
 # Eclipse ImageN 0.4.0
 
-*Restructure project as ImageN, confirming everything compiles so we do not miss anything.*
+Restructure project as ImageN, confirming everything compiles so we do not miss anything.
+
+Scheduled 2025 Q3: https://github.com/eclipse-imagen/imagen/releases/tag/0.4.0 
+
+# Priorities
 
 * [x] Restructure LocationTech Raster Processing Engine to Eclipse ImageN
       
@@ -32,9 +43,9 @@ This page is focused on planned activities. Feature requests and new ideas are r
   * [x] change to Apache License v 2.0
   * [x] project page updated
   * [x] project documentation
-  * [ ] mailing list
+  * [x] mailing list
   * [x] CQ19766 submitted
-  * [ ] CQ19766 code approved
+  * [x] CQ19766 code approved
 
 * [x] Jekyell documentation build using *Just the Docs* theme.
 
@@ -53,12 +64,61 @@ This page is focused on planned activities. Feature requests and new ideas are r
   * [x] License and package changed.
   * [x] integrated into maven build
   * [x] Initial documentation conversation to markdown using pandoc
-  * [ ] Documentation migration (see table below)
+  * [ ] [[Documentation migration]]
   * [x] CQ19766 submitted
   * [x] CQ19766 demos approved
   * [x] CQ19766 tutorial approved
   * [x] CQ19766 tutorial provide replacement images
   * [x] CQ19766 documentation approved
+
+* [x] Maven Structure
+  * [x] Restructure modules for effective distribution
+  * [x] QA check exposure to split package restriction (yes codec and core share a package)
+  * [x] Support Java 17 and Java 21 build
+  * [x] A "legacy" replacement for Java Advanced Imaging API allowing projects to migrate and test by replacing package names.
+        and running a migrate script.
+  * [x] Testing on a branch of JAI-EXT, GeoTools, GeoWebCache, GeoServer
+
+* [x] JAI-EXT Integration
+  * [x] Operators with ROI and NoData support, and test coverage
+  * [x] Concurrent registry, using read write locks for improved performance over synchronized
+  * [x] Concurrent Tile Cache, isolate as separate module due to use of google cache concurrent.
+  * [x] Tentative: Tile Cache using read write locks rather than synchronization
+
+* [ ] Set up clear deprecations for projects migrating to ImageN
+  * [x] isolate unsupported code into legacy module
+  * [ ] deprecate provided codecs, the ImageIO codecs included in JRE are recommended
+  * [x] Isolate deprecate client-server RMI functionality, it is outdated. 
+
+* [x] Release 
+  * [x] Tentative: Project Logo
+  * [x] Migrate instrucitons
+  * [x] Update documentation to describe JAI and JAI-Ext contributions
+    [x] Jiffle User Guide
+ 
+# Eclipse ImageN 0.9.0 
+
+With scope established this is the first release of ImageN that will be used in production across ImageIO-Ext, GeoTools and GeoServer codebase. A series of point releases will clean up the API and docs over the course of development.
+
+Scheduled 2025 Q4:
+
+* [ ] Migrate references to JAI in classes and constants to ImageN
+* [ ] Update documentation
+
+# Eclipse ImageN 1.0.0
+
+The initial full eclipse process release, once API and docs have been cleaned up over the course of 0.9.0 development above.
+
+Scheduled for 2026 Q1:
+
+* [ ] Eclipse Incubation
+
+  * [ ] Release Review (review and feedback from Eclipse community)
+  * [ ] IP changelog (which double checks "contributions" and license)
+
+## Development Priorities
+
+### Documentation Migration
 
 Documentation progress (`x` done, `-` in progress, ` ` no progress):
 
@@ -82,47 +142,6 @@ Documentation progress (`x` done, `-` in progress, ` ` no progress):
 | examples                |          |         |         |         |        |          | -   |
 | api-summary             |          |         |         |         |        |          | x   |
 | codec                   |          |         |         |         |        |          | x   |
-
-## Maven Structure
-
-* [ ] Restructure modules for effective distribution
-  * [x] QA check exposure to split package restriction (yes codec and core share a package)
-  * [ ] Tentative: If required use ServiceLocator to register operations across jars
-* [x] Support Java 17 build
-* [x] A replacement for Java Advanced Imaging API allowing projects to migrate and test by replacing package names.
-      and running a migrate script.
-
-  * [x] Testing on a branch of JAI-EXT, GeoTools, GeoWebCache, GeoServer
-
-* [x] JAI-EXT improvements
-  * [x] Operators with ROI and NoData support, and test coverage
-  * [x] Concurrent registry, using read write locks for improved performance over synchronized
-  * [x] Concurrent Tile Cache, isolate as separate module due to use of google cache concurrent.
-  * [ ] Tentative: Tile Cache using read write locks rather than synchronization
-
-* [ ] Set up clear deprecations for projects migrating to ImageN
-  * [ ] isolate unsupported code into legacy module
-  * [ ] deprecate provided codecs, the ImageIO codecs included in JRE are recommended
-  * [ ] deprecate client-server RMI functionality, it is outdated.
-
-* [ ] Release 
-  * [x] Tentative: Project Logo
-  * [x] Migrate instrucitons
-  * [x] Update documentation to describe JAI and JAI-Ext contributions
-    [x] Jiffle User Guide
- 
-# Eclipse ImageN 0.5.0 
-
-*Migrate JAI references to ImageN.*
-
-* [ ] Migrate constants
-* [ ] Update documentation
-
-# Eclipse ImageN 1.0.0
-
-*Initial Eclipse ImageN release.*
-
-* [ ] Eclipse Incubation
-
-  * [ ] Release Review (review and feedback from Eclipse community)
-  * [ ] IP changelog (which double checks "contributions" and license)
+| jai-ext                 |          |         |         |         |        |          | x   |
+| Jiffle DSL              | x        | x       | x       | x       | -      | x        | -   |
+  
